@@ -1,0 +1,14 @@
+# This file describes a Fastly Compute package. To learn more visit:
+# https://www.fastly.com/documentation/reference/compute/fastly-toml
+
+authors = ["developer@example.com"]
+description = "Edge-based personalization engine — dynamic edge content optimization using Fastly Compute geolocation headers and device detection at the POP"
+language = "javascript"
+manifest_version = 3
+name = "fastly-edge-personalization"
+service_id = "TpcayosF4xl4cF6OHtLp7r"
+
+[local_server]
+
+[scripts]
+  build = "npm exec js-compute-runtime ./src/index.js ./bin/main.wasm"

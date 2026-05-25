@@ -1,0 +1,13 @@
+{
+  "name": "fastly-edge-personalization",
+  "version": "1.0.0",
+  "description": "Edge-based personalization engine — contextual web personalization via Fastly Compute geolocation headers and device detection",
+  "private": true,
+  "devDependencies": {
+    "@fastly/js-compute": "^3.0.0"
+  },
+  "scripts": {
+    "build": "js-compute-runtime ./src/index.js ./bin/main.wasm",
+    "start": "fastly compute serve"
+  }
+}
