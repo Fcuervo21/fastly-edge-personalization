@@ -1,8 +1,10 @@
 # Edge Personalization Engine — Fastly Compute Demo
 
 Dynamic edge content optimization using Fastly Compute geolocation headers and device detection at the POP. A contextual web personalization engine that compiles tailored HTML natively at the edge — zero origin, zero latency.
+Webpage: https://cheaply-joint-goshawk.edgecompute.app/
 
 ---
+Created by Fernando Cuervo
 
 ## Fastly Solution
 
